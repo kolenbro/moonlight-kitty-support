@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>까망이 솔리테어 게임 지원 · Kitty Solitaire Game support</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: radial-gradient(ellipse at top left, #293d70, transparent 38rem), #101934; color: #e2eafb; font: 1rem/1.65 system-ui, sans-serif; overflow-wrap: anywhere }
+    main { max-width: 43rem; margin: auto; padding: 1rem clamp(1rem, 5vw, 2rem) 3rem }
+    section { padding: 1.25rem 0; scroll-margin-top: .5rem }
+    section + section { border-top: 1px solid #ffffff38; margin-top: 1.5rem }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap }
+    header b { color: #ffdf93; letter-spacing: .02em }
+    h1, h2, h3 { margin: 1.3em 0 .35em; line-height: 1.3; color: #fff; text-wrap: balance }
+    h1, #support-en { font-size: clamp(1.75rem, 6vw, 2.25rem); margin-top: .5em }
+    h2, h3 { font-size: 1.12rem }
+    p { margin: 0 0 .7rem }
+    :lang(ko) { word-break: keep-all }
+    a { color: #a0f6de; text-underline-offset: .22em; display: inline-block; padding: .55rem 0; min-height: 44px }
+    p a { display: inline; padding: 0 }
+    a:focus-visible, a:hover { color: #ffe5a6 }
+    aside { background: #ffffff0e; border: 1px solid #ffffff24; border-radius: 1.25rem; padding: 1rem 1.25rem .6rem; margin-top: 1.5rem }
+    aside :first-child { margin-top: 0 }
+  </style>
+</head>
+<body>
+  <main>
+    <section id="ko" aria-labelledby="support-ko">
+      <header><b>☾ 까망이 솔리테어</b><a href="#en" lang="en">English</a></header>
+      <h1 id="support-ko">게임 지원</h1>
+      <p>iOS 17 이상이 설치된 iPhone에서 플레이할 수 있습니다.</p>
+      <h2>카드를 어떻게 옮기나요?</h2>
+      <p>왼쪽 위 덱을 탭하면 한 장씩 펼쳐집니다. 카드 한 장을 탭하면 옮길 수 있는 자리로 이동합니다. 원하는 열에 직접 놓으려면 카드를 끌어 보세요. 순서대로 이어진 묶음은 첫 장을 잡고 함께 옮길 수 있습니다.</p>
+      <h2>더 이상 옮길 곳이 없어요</h2>
+      <p><strong>힌트</strong>를 눌러 다음 수를 찾거나 <strong>무르기</strong>로 직전 수를 되돌려 보세요. 덱을 다 뽑았다면 왼쪽 위 빈자리를 눌러 남은 카드를 다시 돌릴 수 있습니다. 무작위로 섞은 판은 풀리지 않을 수도 있습니다.</p>
+      <h2>이어 하려면 어떻게 하나요?</h2>
+      <p>앱을 다시 열면 이 iPhone에 저장된 판과 무르기 기록을 불러옵니다. 진행한 판을 처음부터 다시 시작하거나 새로 섞으면 이전 판은 중단으로 기록됩니다. 오른쪽 위 트로피에서 전체 통계와 최근 10판을 확인하세요.</p>
+      <h2>언어나 소리를 바꾸고 싶어요</h2>
+      <p>오른쪽 위 톱니바퀴를 누르세요. 한국어, 영어, 일본어, 중국어 간체, 스페인어 중 하나를 선택하고 배경음악과 효과음을 따로 켜거나 끌 수 있습니다. 소리가 들리지 않으면 iPhone의 무음 모드와 음량도 확인하세요.</p>
+      <aside>
+      <h2>게임 문의</h2>
+      <p>GitHub에 로그인해 새 이슈를 열고 제목에 ‘까망이 솔리테어’를 적어 주세요. 사용 중인 iPhone 모델, iOS 버전과 문제가 발생하기 직전에 한 동작을 알려 주시면 도움이 됩니다.</p>
+      <p><strong>작성자 이름과 글이 공개됩니다.</strong> 연락처, 비밀번호, 개인정보가 보이는 스크린샷은 올리지 마세요.</p>
+      <a href="https://github.com/kolenbro/moonlight-kitty-support/issues">GitHub 문의 게시판 열기</a>
+      </aside>
+      <a href="privacy.html#ko">개인정보 처리방침</a>
+    </section>
+    <section id="en" lang="en" aria-labelledby="support-en">
+      <header><b>☾ Kitty Solitaire</b><a href="#ko" lang="ko">한국어</a></header>
+      <h2 id="support-en">Game support</h2>
+      <p>For iPhone with iOS 17 or later.</p>
+      <h3>How do I move cards?</h3>
+      <p>Tap the deck at the top left to draw one card. Tap a face-up card to move it automatically, or drag it to a column of your choice. Drag the first card of a sequence to move the whole group.</p>
+      <h3>What if I’m stuck?</h3>
+      <p>Tap <strong>Hint</strong> for a suggestion or <strong>Undo</strong> to take back your last move. When the deck runs out, tap its empty space to turn the remaining cards over again. Some random deals have no solution.</p>
+      <h3>How do I resume a game?</h3>
+      <p>Reopen the app on the same iPhone to resume your saved game with its undo history. Restarting or reshuffling after a move counts an unfinished game as abandoned. Tap the trophy at the top right to see your statistics and last 10 games.</p>
+      <h3>Where are the language and sound controls?</h3>
+      <p>Tap the gear at the top right to choose English, Korean, Japanese, Simplified Chinese, or Spanish. Music and sound effects have separate switches. If you hear no sound, check Silent mode and your iPhone’s volume.</p>
+      <aside>
+      <h3>Contact support</h3>
+      <p>Sign in to GitHub and open a new issue with “Kitty Solitaire” in the title. Include your iPhone model, iOS version, and the steps that led to the issue.</p>
+      <p><strong>Your username and post are public.</strong> Leave out contact details, passwords, and screenshots that show personal information.</p>
+      <a href="https://github.com/kolenbro/moonlight-kitty-support/issues">Open GitHub Issues</a>
+      </aside>
+      <a href="privacy.html#en">Privacy policy</a>
+    </section>
+  </main>
+</body>
+</html>
